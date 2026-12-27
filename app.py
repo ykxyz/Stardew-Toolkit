@@ -19,8 +19,8 @@ DEMO_XML = """<?xml version="1.0" encoding="utf-8"?>
   <dayOfMonth>18</dayOfMonth>
   <year>1</year>
   <player>
-    <name>Yazid</name>
-    <farmName>Bousseltane</farmName>
+    <name>player</name>
+    <farmName>demo</farmName>
     <money>2450</money>
     <totalMoneyEarned>18250</totalMoneyEarned>
     <maxItems>12</maxItems>
