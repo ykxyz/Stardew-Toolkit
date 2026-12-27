@@ -31,7 +31,6 @@ streamlit run app.py
 
 Extract game data directly from your local XML save file. If you don't have a save handy, use the built-in demo mode to preview features instantly.
 
-![Save-File Inspector Interface](pRvwdAWB0R.jpg)
 
 - **Total Earnings Tracking**: Reads cumulative historical gold.
 - **Museum Artifact Auditor**: Cross-references donated pieces against the master catalog to identify missing Dwarf Scrolls, ancient seeds, and relics.
@@ -52,7 +51,6 @@ Press `Win + R`, paste this, and press Enter:
 
 Maximize your plantable soil without leaving dry patches, wasting resources, or blocking paths.
 
-![Layout Optimizer Grid Display](2d00d4901b6c.jpg)
 
 - **Dynamic Grid Sizing**: Custom dimensions up to 25x25.
 - **Multi-Tier Support**: Select Regular (4 tiles), Quality (8 tiles), or Iridium (24 tiles).
@@ -66,7 +64,6 @@ Maximize your plantable soil without leaving dry patches, wasting resources, or 
 
 Explore Pelican Town's daily pedestrian dynamics using 2D tile-grid graph shortest pathing.
 
-![Villager Pathing Visualizer](K_VBJqmeBvpgK5V7.jpg)
 
 - **Schedule Modeling**: Track villagers like Abigail, Sebastian, and Leah between key landmarks across the day.
 - **BFS Shortest-Path Calculation**: Computes the exact tile-by-tile journey between destinations.
@@ -74,5 +71,3 @@ Explore Pelican Town's daily pedestrian dynamics using 2D tile-grid graph shorte
 - **Route Leg Inspection**: Step through daily schedules hour-by-hour to see where villagers are traveling.
 
 ---
-
-*Made with ☕ and 🌾 for the Stardew Valley community.*
